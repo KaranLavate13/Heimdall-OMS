@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEIMDALL OMS — THE GUARDIAN THAT SEES ALL | Valad Infotech</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e2430'/%3E%3Cg fill='none' stroke='%23dfb03c' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M 20 22 L 20 52 M 44 22 L 44 52 M 32 10 L 32 54 M 20 27 L 44 41 M 20 41 L 44 27 M 32 10 L 44 17 M 32 23 L 44 30'/%3E%3C/g%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="theme-obsidian">
+  <!-- EXACT INLINE SVG BRAND SPRITE (HELMET, RUNIC WORDMARK & SIGIL) -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+    <defs>
+      <filter id="helmGlow" x="-25%" y="-25%" width="150%" height="150%">
+        <feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#dfb03c" flood-opacity="0.42" />
+      </filter>
+    </defs>
+
+    <!-- 1. EXACT HEIMDALL HELMET (Menu Button + Hero Emblem) -->
+    <symbol id="heimdall-helm" viewBox="0 0 200 220">
+      <g fill="#dfb03c" filter="url(#helmGlow)">
+        <!-- Upper Crown, Twin Blunt-Tipped Horns & Tapered Nose Guard -->
+        <path d="M 72 24 L 62 11 C 34 32, 24 68, 28 97 L 60 124 C 69 121, 79 123, 89 128 L 93 138 L 107 138 L 111 128 C 121 123, 131 121, 140 124 L 172 97 C 176 68, 166 32, 138 11 L 128 24 C 147 45, 147 74, 130 85 C 121 89, 111 81, 100 81 C 89 81, 79 89, 70 85 C 53 74, 53 45, 72 24 Z" />
+        <!-- Left & Right Temple Wing Flanges -->
+        <path d="M 24 103 L 61 130 C 53 131, 45 135, 42 144 C 39 143, 37 140, 39 134 C 34 124, 29 114, 24 103 Z" />
+        <path d="M 176 103 L 139 130 C 147 131, 155 135, 158 144 C 161 143, 163 140, 161 134 C 166 124, 171 114, 176 103 Z" />
+        <!-- Left & Right Layered Arched Cheek Ribs -->
+        <path d="M 43 147 C 47 137, 58 133, 68 137 L 72 141 C 61 137, 50 140, 46 150 Z" />
+        <path d="M 157 147 C 153 137, 142 133, 132 137 L 128 141 C 139 137, 150 140, 154 150 Z" />
+        <!-- Left & Right Main Cheek Blades -->
+        <path d="M 50 149 C 57 141, 68 141, 75 148 C 80 157, 83 176, 88 205 C 83 197, 79 184, 74 166 C 71 155, 63 148, 50 149 Z" />
+        <path d="M 150 149 C 143 141, 132 141, 125 148 C 120 157, 117 176, 112 205 C 117 197, 121 184, 126 166 C 129 155, 137 148, 150 149 Z" />
+        <!-- Left & Right Outer Cheek Bevel Trim -->
+        <path d="M 47 153 C 56 150, 66 154, 70 165 C 74 178, 78 191, 83 202 L 77 196 C 72 185, 68 173, 64 162 C 61 155, 54 153, 47 155 Z" />
+        <path d="M 153 153 C 144 150, 134 154, 130 165 C 126 178, 122 191, 117 202 L 123 196 C 128 185, 132 173, 136 162 C 139 155, 146 153, 153 155 Z" />
+      </g>
+    </symbol>
+
+    <!-- 2. EXACT RUNIC "HEIMDALL" WORDMARK -->
+    <symbol id="heimdall-wordmark" viewBox="0 0 420 76">
+      <g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+        <!-- H (pinched bowtie X crossbar) -->
+        <path d="M 14 10 L 14 66 M 38 10 L 38 66 M 14 33 L 38 45 M 14 45 L 38 33" />
+        <!-- E (wide top/bottom bars + double middle ticks) -->
+        <path d="M 66 12 L 66 64 M 66 12 L 90 11 M 66 64 L 91 63 M 66 34 L 78 34 M 66 43 L 78 43" />
+        <!-- I (pillar with flat top/bottom serifs) -->
+        <path d="M 128 11 L 128 65 M 115 11 L 141 11 M 115 65 L 141 65" />
+        <!-- M (nested double top chevron) -->
+        <path d="M 168 11 L 168 66 M 194 11 L 194 66 M 168 12 L 181 24 L 194 12 M 168 23 L 181 35 L 194 23" />
+        <!-- D (angular triangular rune bowl) -->
+        <path d="M 224 10 L 224 66 M 224 13 L 248 38 L 224 63" />
+        <!-- A (pointed apex + downward-sloping diagonal slash) -->
+        <path d="M 275 65 L 289 10 L 302 65 M 271 39 L 301 63" />
+        <!-- L (vertical stem + closed triangular heel) -->
+        <path d="M 328 10 L 328 65 L 354 65 L 328 50" />
+        <!-- L (vertical stem + closed triangular heel) -->
+        <path d="M 380 10 L 380 65 L 406 65 L 380 50" />
+      </g>
+    </symbol>
+
+    <!-- 3. HEIMDALL'S SIGIL (Bound-Rune Stave with Matte Gold Texture & Glow) -->
+    <symbol id="heimdall-sigil" viewBox="0 0 64 64">
+      <g fill="none" stroke="#dfb03c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#helmGlow)">
+        <!-- Outer left and right vertical staves -->
+        <path d="M 20 22 L 20 53 M 44 22 L 44 53" />
+        <!-- Taller central pole extending above side staves -->
+        <path d="M 32 9 L 32 55" />
+        <!-- Cross-stave X motif connecting left, center, and right staves -->
+        <path d="M 20 27 L 44 41 M 20 41 L 44 27" />
+        <!-- Upper angled branches on the extended central spire -->
+        <path d="M 32 9 L 44 16 M 32 22 L 44 29" />
+      </g>
+    </symbol>
+
+    <!-- Eye / Eye-Off Icons for Password Visibility Toggles -->
+    <symbol id="icon-eye" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 1 12 C 4.5 6.5, 8.8 4, 12 4 C 15.2 4, 19.5 6.5, 23 12 C 19.5 17.5, 15.2 20, 12 20 C 8.8 20, 4.5 17.5, 1 12 Z" />
+        <circle cx="12" cy="12" r="3" />
+      </g>
+    </symbol>
+    <symbol id="icon-eye-off" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 10.6 5.2 C 11.1 5.1, 11.5 5, 12 5 C 15.5 5, 19.5 7.4, 22.5 12 C 21.1 14.1, 19.4 15.8, 17.5 16.9" />
+        <path d="M 6.5 6.9 C 4.3 8.2, 2.5 9.9, 1.5 12 C 4.5 16.6, 8.5 19, 12 19 C 13.5 19, 15 18.6, 16.4 17.9" />
+        <path d="M 9.9 9.9 C 9.3 10.5, 9 11.2, 9 12 C 9 13.7, 10.3 15, 12 15 C 12.8 15, 13.5 14.7, 14.1 14.1" />
+        <line x1="2" y1="2" x2="22" y2="22" />
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ANIMATED BIFROST & GATE TO ASGARD BACKGROUND CANVAS -->
+  <canvas id="bgParticles" aria-hidden="true"></canvas>
+
+  <!-- 4-SECOND CINEMATIC SPLASH OVERLAY -->
+  <div id="splashOverlay" class="splash-overlay" role="dialog" aria-label="HEIMDALL OMS Launch Sequence">
+    <div class="splash-stage">
+      <div class="splash-emblem-group">
+        <svg class="splash-helm-svg" width="176" height="176" aria-hidden="true">
+          <use href="#heimdall-helm"></use>
+        </svg>
+        <svg class="splash-wordmark-svg" width="340" height="62" aria-label="HEIMDALL">
+          <use href="#heimdall-wordmark"></use>
+        </svg>
+      </div>
+      <div id="splashTaglineBox" class="splash-tagline-box">
+        <span class="splash-tagline-wipe" aria-hidden="true"></span>
+        <span class="splash-tagline-text">THE GUARDIAN THAT SEES ALL</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGN-IN GATE -->
+  <section id="loginGate" class="login-gate hidden" aria-label="HEIMDALL OMS Sign In">
+    <div class="glass-card login-card">
+      <div class="login-brand">
+        <svg class="login-helm-svg" width="92" height="92" aria-hidden="true">
+          <use href="#heimdall-helm"></use>
+        </svg>
+        <svg class="login-wordmark-svg" width="230" height="44" aria-label="HEIMDALL">
+          <use href="#heimdall-wordmark"></use>
+        </svg>
+        <p class="login-subtitle">THE GUARDIAN THAT SEES ALL • VALAD INFOTECH OPERATIONS PORTAL</p>
+      </div>
+
+      <form id="loginForm" class="stack-form" novalidate>
+        <div class="form-group">
+          <label for="loginUsername">User ID</label>
+          <input
+            id="loginUsername"
+            name="username"
+            type="text"
+            autocomplete="username"
+            placeholder="Enter authorized User ID"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="password-input-wrap">
+            <input
+              id="loginPassword"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter password"
+              required
+            />
+            <button
+              id="toggleLoginPassword"
+              type="button"
+              class="password-toggle-btn"
+              aria-label="Show password"
+              aria-pressed="false"
+            >
+              <svg width="18" height="18" aria-hidden="true">
+                <use href="#icon-eye"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="loginError" class="alert-banner hidden" role="alert"></div>
+
+        <button id="loginSubmitBtn" type="submit" class="btn btn-primary btn-block">
+          Sign In to Portal
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ACTIVE PORTAL SHELL -->
+  <div id="portalShell" class="portal-shell hidden">
+    <!-- LEFT NAVIGATION SIDEBAR (292px EXPANDED / 0px COLLAPSED) -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <button
+          type="button"
+          class="brand-home-btn"
+          data-navigate-tab="home"
+          title="Return to Home & Dashboards"
+        >
+          <svg class="sidebar-sigil-svg" width="38" height="38" aria-hidden="true">
+            <use href="#heimdall-sigil"></use>
+          </svg>
+          <span class="brand-text-stack">
+            <svg class="sidebar-wordmark-svg" width="134" height="24" aria-label="HEIMDALL">
+              <use href="#heimdall-wordmark"></use>
+            </svg>
+            <span class="brand-tagline">THE GUARDIAN THAT SEES ALL</span>
+          </span>
+        </button>
+
+        <button
+          id="sidebarToggle"
+          type="button"
+          class="helm-menu-btn"
+          aria-label="Collapse sidebar menu"
+          title="Collapse Sidebar"
+        >
+          <svg width="26" height="26" aria-hidden="true">
+            <use href="#heimdall-helm"></use>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="nav-list" aria-label="Modules">
+        <button type="button" class="nav-item active" data-tab="home">
+          <span class="nav-label">Home & Dashboards</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="crm">
+          <span class="nav-label">CRM & Leads</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="quotes">
+          <span class="nav-label">RFQs & Quotes</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="projects">
+          <span class="nav-label">Projects & Execution</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="qa">
+          <span class="nav-label">Changes, QA & Closure</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="finance">
+          <span class="nav-label">Invoicing & Finance</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="governance">
+          <span class="nav-label">Controls & Governance</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="audit">
+          <span class="nav-label">Write-Only Audit Trail</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="settings">
+          <span class="nav-label">Settings</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- MAIN WORKSPACE COLUMN -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <!-- Visible only when sidebar is collapsed (.portal-shell.sidebar-closed) -->
+          <div class="topbar-reopen-wrap">
+            <button
+              id="sidebarReopenBtn"
+              type="button"
+              class="helm-menu-btn"
+              data-mobile-menu="true"
+              aria-label="Open sidebar menu"
+              title="Open Sidebar"
+            >
+              <svg width="26" height="26" aria-hidden="true">
+                <use href="#heimdall-helm"></use>
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="topbar-brand-reopen"
+              data-navigate-tab="home"
+              title="Home & Dashboards"
+            >
+              <svg class="topbar-sigil-svg" width="24" height="24" aria-hidden="true">
+                <use href="#heimdall-sigil"></use>
+              </svg>
+              <span class="topbar-brand-stack">
+                <svg class="topbar-wordmark-svg" width="100" height="19" aria-label="HEIMDALL">
+                  <use href="#heimdall-wordmark"></use>
+                </svg>
+                <span class="topbar-tagline">THE GUARDIAN THAT SEES ALL</span>
+              </span>
+            </button>
+            <span class="topbar-divider" aria-hidden="true"></span>
+          </div>
+
+          <!-- Upper tab indicator using Heimdall's Sigil -->
+          <span id="upperTabSigil" class="upper-tab-sigil" aria-hidden="true">
+            <svg width="20" height="20">
+              <use href="#heimdall-sigil"></use>
+            </svg>
+          </span>
+
+          <div class="page-heading-group">
+            <h1 id="pageTitle" class="page-title">Home & Dashboards</h1>
+            <p id="pageSubtitle" class="page-subtitle hidden"></p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="exportFullXlsxBtn" type="button" class="btn btn-secondary">
+            Export XLSX
+          </button>
+          <div class="user-badge">
+            <span id="currentUserName" class="user-name">Syed</span>
+            <span id="currentUserRole" class="user-role">General Manager</span>
+          </div>
+          <button id="logoutBtn" type="button" class="btn btn-ghost">
+            Logout
+          </button>
+        </div>
+      </header>
+
+      <div id="globalFeedback" class="feedback-banner hidden" role="status"></div>
+
+      <main class="content-area">
+        <!-- ================================================================
+             1. HOME & DASHBOARDS (#tab-home)
+             ================================================================ -->
+        <section id="tab-home" class="tab-panel active" aria-labelledby="pageTitle">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Operational Command Overview</h2>
+            <button type="button" class="btn btn-export" data-export-tab="home">
+              Export Excel
+            </button>
+          </div>
+
+          <div id="homeKpiGrid" class="kpi-grid">
+            <article class="glass-card kpi-card" data-jump-tab="home">
+              <span class="kpi-label">Pending Gate Approvals</span>
+              <strong id="kpiPendingGates" class="kpi-value">0</strong>
+            </article>
+            <article class="glass-card kpi-card" data-jump-tab="projects">
+              <span class="kpi-label">Active Maritime Projects</span>
+              <strong id="kpiActiveProjects" class="kpi-value">0</strong>
+            </article>
+            <article class="glass-card kpi-card" data-jump-tab="quotes">
+              <span class="kpi-label">Pending Quotations</span>
+              <strong id="kpiPendingQuotes" class="kpi-value">0</strong>
+            </article>
+            <article class="glass-card kpi-card" data-jump-tab="finance">
+              <span class="kpi-label">Open Milestone Invoices</span>
+              <strong id="kpiOpenInvoices" class="kpi-value">0</strong>
+            </article>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Operational Gate Pipeline</h3>
+            </div>
+
+            <form id="newGateRecordForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="gateAccountSelect">Client Account</label>
+                <select id="gateAccountSelect" name="account_id" required></select>
+              </div>
+              <div class="form-group">
+                <label for="gateStageSelect">Operational Stage</label>
+                <select id="gateStageSelect" name="stage_name" required></select>
+              </div>
+              <div class="form-group">
+                <label for="gatePrioritySelect">Priority</label>
+                <select id="gatePrioritySelect" name="priority">
+                  <option value="Standard">Standard</option>
+                  <option value="High">High</option>
+                  <option value="Critical">Critical</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="gateDealSelect">Linked Deal (Optional)</label>
+                <select id="gateDealSelect" name="deal_id"></select>
+              </div>
+              <div class="form-group">
+                <label for="gateQuoteSelect">Linked Quote (Optional)</label>
+                <select id="gateQuoteSelect" name="quote_id"></select>
+              </div>
+              <div class="form-group">
+                <label for="gateProjectSelect">Linked Project (Optional)</label>
+                <select id="gateProjectSelect" name="project_id"></select>
+              </div>
+              <div class="form-group span-2">
+                <label for="gateNotesInput">Gate Notes</label>
+                <input
+                  id="gateNotesInput"
+                  name="notes"
+                  type="text"
+                  placeholder="Enter verification or clearance context"
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Add Gate Record</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Gate ID</th>
+                    <th>Account</th>
+                    <th>FK Links</th>
+                    <th>Operational Stage</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Submitted By</th>
+                    <th>Approved By</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="gateRecordsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             2. CRM & LEADS (#tab-crm)
+             ================================================================ -->
+        <section id="tab-crm" class="tab-panel" aria-label="CRM & Leads">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">CRM, BDM Funnel & Commercial Pipeline</h2>
+            <button type="button" class="btn btn-export" data-export-tab="crm">
+              Export Excel
+            </button>
+          </div>
+
+          <!-- 4 Interactive Real-Time KPI Cards (20px bottom margin before sub-tabs) -->
+          <div id="crmKpiGrid" class="kpi-grid crm-kpi-grid">
+            <article
+              class="glass-card kpi-card has-popover"
+              data-jump-subtab="leads"
+              tabindex="0"
+            >
+              <span class="kpi-label">Total Leads</span>
+              <strong id="kpiLeadsCount" class="kpi-value">0</strong>
+              <div id="hoverLeadsDetail" class="kpi-popover" role="tooltip"></div>
+            </article>
+
+            <article
+              class="glass-card kpi-card has-popover"
+              data-jump-subtab="account"
+              tabindex="0"
+            >
+              <span class="kpi-label">Accounts</span>
+              <strong id="kpiAccountsCount" class="kpi-value">0</strong>
+              <div id="hoverAccountsDetail" class="kpi-popover" role="tooltip"></div>
+            </article>
+
+            <article
+              class="glass-card kpi-card has-popover"
+              data-jump-subtab="deals"
+              tabindex="0"
+            >
+              <span class="kpi-label">Active Deals</span>
+              <strong id="kpiDealsCount" class="kpi-value">0</strong>
+              <div id="hoverDealsDetail" class="kpi-popover" role="tooltip"></div>
+            </article>
+
+            <article
+              class="glass-card kpi-card has-popover"
+              data-jump-subtab="reports"
+              tabindex="0"
+            >
+              <span class="kpi-label">Conversion & Rechecks</span>
+              <strong id="kpiConversionRate" class="kpi-value">0%</strong>
+              <div id="hoverReportsDetail" class="kpi-popover" role="tooltip"></div>
+            </article>
+          </div>
+
+          <!-- 4 Sub-Tabs (20px bottom margin before content card) -->
+          <div class="subtab-bar" role="tablist" aria-label="CRM Sub-Views">
+            <button
+              type="button"
+              class="subtab-btn active"
+              data-subtab="leads"
+              aria-selected="true"
+            >
+              Leads
+            </button>
+            <button
+              type="button"
+              class="subtab-btn"
+              data-subtab="account"
+              aria-selected="false"
+            >
+              Account
+            </button>
+            <button
+              type="button"
+              class="subtab-btn"
+              data-subtab="deals"
+              aria-selected="false"
+            >
+              Deals
+            </button>
+            <button
+              type="button"
+              class="subtab-btn"
+              data-subtab="reports"
+              aria-selected="false"
+            >
+              Reports
+            </button>
+          </div>
+
+          <!-- Sub-Tab A: Leads (Gate-Free Progression) -->
+          <div id="crm-subtab-leads" class="subtab-panel active">
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>BDM Leads Pipeline (Gate-Free Stage Progression)</h3>
+              </div>
+
+              <form id="newLeadForm" class="inline-form-grid">
+                <div class="form-group">
+                  <label for="leadAccountSelect">Client Account</label>
+                  <select id="leadAccountSelect" name="account_id" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="leadTitleInput">Lead Opportunity</label>
+                  <input
+                    id="leadTitleInput"
+                    name="lead_title"
+                    type="text"
+                    placeholder="e.g., Fleet PMS Rollout"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="leadStageSelect">BDM Stage</label>
+                  <select id="leadStageSelect" name="stage" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="leadValueInput">Estimated Value</label>
+                  <input
+                    id="leadValueInput"
+                    name="estimated_value"
+                    type="number"
+                    step="0.01"
+                    min="0"
+                    value="0"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="leadCurrencySelect">Currency</label>
+                  <select id="leadCurrencySelect" name="currency">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="INR">INR</option>
+                    <option value="AED">AED</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="leadNextActionInput">Next Action</label>
+                  <input
+                    id="leadNextActionInput"
+                    name="next_action"
+                    type="text"
+                    placeholder="Next outreach step"
+                  />
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Create Lead</button>
+                </div>
+              </form>
+
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Lead ID</th>
+                      <th>Account ID & Name</th>
+                      <th>Opportunity</th>
+                      <th>Estimated Value</th>
+                      <th>BDM Stage (Free Move)</th>
+                      <th>Next Action</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="crmLeadsBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab B: Account (HOT / WARM / COLD + 6-Month Recheck) -->
+          <div id="crm-subtab-account" class="subtab-panel">
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>Client Accounts & Temperature Classification</h3>
+              </div>
+
+              <form id="newAccountForm" class="inline-form-grid">
+                <div class="form-group">
+                  <label for="accountCompanyInput">Company Name</label>
+                  <input
+                    id="accountCompanyInput"
+                    name="company_name"
+                    type="text"
+                    placeholder="Maritime operator name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="accountFleetInput">Vessel Fleet Count</label>
+                  <input
+                    id="accountFleetInput"
+                    name="vessel_fleet_count"
+                    type="number"
+                    min="0"
+                    value="10"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="accountFlagInput">Flag State</label>
+                  <input
+                    id="accountFlagInput"
+                    name="flag_state"
+                    type="text"
+                    placeholder="e.g., Norway, Panama, UAE"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="accountTierSelect">Temperature Tier</label>
+                  <select id="accountTierSelect" name="tier">
+                    <option value="HOT">HOT — Interested</option>
+                    <option value="WARM" selected>WARM — Confused / Management Consultation</option>
+                    <option value="COLD">COLD — Not Interested / 6-Month Recheck</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="accountContactInput">Contact Person</label>
+                  <input
+                    id="accountContactInput"
+                    name="contact_person"
+                    type="text"
+                    placeholder="Primary stakeholder"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="accountEmailInput">Contact Email</label>
+                  <input
+                    id="accountEmailInput"
+                    name="contact_email"
+                    type="email"
+                    placeholder="ops@company.example"
+                    required
+                  />
+                </div>
+                <div class="form-group span-2">
+                  <label for="accountNotesInput">Account Notes</label>
+                  <input
+                    id="accountNotesInput"
+                    name="notes"
+                    type="text"
+                    placeholder="Consultation notes or recheck context"
+                  />
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Add Account</button>
+                </div>
+              </form>
+
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Account ID</th>
+                      <th>Company Name</th>
+                      <th>Fleet & Flag</th>
+                      <th>Contact</th>
+                      <th>Tier Badge</th>
+                      <th>6-Month Recheck Date</th>
+                      <th>Update Tier</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="crmAccountsBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab C: Deals (Amount Assignment + Kanban Board + Deals Table) -->
+          <div id="crm-subtab-deals" class="subtab-panel">
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>Assign Amount to Deal or Project</h3>
+              </div>
+              <form id="assignAmountForm" class="inline-form-grid">
+                <div class="form-group">
+                  <label for="assignTargetTypeSelect">Target Type</label>
+                  <select id="assignTargetTypeSelect" name="target_type" required>
+                    <option value="deal">Deal</option>
+                    <option value="project">Project</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="assignTargetSelect">Target Record</label>
+                  <select id="assignTargetSelect" name="target_id" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="assignAmountInput">Assigned Amount</label>
+                  <input
+                    id="assignAmountInput"
+                    name="amount"
+                    type="number"
+                    step="0.01"
+                    min="0.01"
+                    placeholder="0.00"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="assignCurrencySelect">Currency</label>
+                  <select id="assignCurrencySelect" name="currency">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="INR">INR</option>
+                    <option value="AED">AED</option>
+                  </select>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Assign Amount</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>Deal Stage Board</h3>
+              </div>
+              <div id="dealStageBoard" class="kanban-board"></div>
+            </div>
+
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>Commercial Deals Ledger</h3>
+              </div>
+              <form id="newDealForm" class="inline-form-grid">
+                <div class="form-group">
+                  <label for="dealAccountSelect">Client Account</label>
+                  <select id="dealAccountSelect" name="account_id" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="dealLeadSelect">Source Lead (Optional)</label>
+                  <select id="dealLeadSelect" name="lead_id"></select>
+                </div>
+                <div class="form-group">
+                  <label for="dealNameInput">Deal Name</label>
+                  <input
+                    id="dealNameInput"
+                    name="deal_name"
+                    type="text"
+                    placeholder="Commercial deal title"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="dealStageSelect">Deal Stage</label>
+                  <select id="dealStageSelect" name="stage" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="dealAmountInput">Amount</label>
+                  <input
+                    id="dealAmountInput"
+                    name="amount"
+                    type="number"
+                    step="0.01"
+                    min="0"
+                    value="0"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="dealCurrencySelect">Currency</label>
+                  <select id="dealCurrencySelect" name="currency">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="INR">INR</option>
+                    <option value="AED">AED</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="dealServiceLineSelect">Service Line</label>
+                  <select id="dealServiceLineSelect" name="service_line">
+                    <option value="PMS">PMS</option>
+                    <option value="INVENTORY">INVENTORY</option>
+                    <option value="DRYDOCK">DRYDOCK</option>
+                    <option value="KPO">KPO</option>
+                  </select>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Create Deal</button>
+                </div>
+              </form>
+
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Deal ID</th>
+                      <th>Account & Lead FK</th>
+                      <th>Deal Name</th>
+                      <th>Service Line</th>
+                      <th>Amount</th>
+                      <th>Stage & Win %</th>
+                      <th>Move Stage</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="crmDealsBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab D: Reports -->
+          <div id="crm-subtab-reports" class="subtab-panel">
+            <div class="glass-card panel-card">
+              <div class="panel-header">
+                <h3>CRM & BDM Funnel Summary</h3>
+              </div>
+              <div id="crmReportSummary" class="report-summary-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             3. RFQs & QUOTES (#tab-quotes)
+             ================================================================ -->
+        <section id="tab-quotes" class="tab-panel" aria-label="RFQs & Quotes">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Versioned Quotations & Commercial Approvals</h2>
+            <button type="button" class="btn btn-export" data-export-tab="quotes">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Issue Versioned Quotation</h3>
+            </div>
+            <form id="newQuoteForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="quoteDealSelect">Target Deal</label>
+                <select id="quoteDealSelect" name="deal_id" required></select>
+              </div>
+              <div class="form-group">
+                <label for="quoteAmountInput">Quoted Amount</label>
+                <input
+                  id="quoteAmountInput"
+                  name="amount"
+                  type="number"
+                  step="0.01"
+                  min="0.01"
+                  placeholder="0.00"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="quoteCurrencySelect">Currency</label>
+                <select id="quoteCurrencySelect" name="currency">
+                  <option value="USD">USD</option>
+                  <option value="EUR">EUR</option>
+                  <option value="INR">INR</option>
+                  <option value="AED">AED</option>
+                </select>
+              </div>
+              <div class="form-group span-2">
+                <label for="quoteScopeInput">Scope Summary</label>
+                <input
+                  id="quoteScopeInput"
+                  name="scope_summary"
+                  type="text"
+                  placeholder="Deliverables, vessels, and commercial terms"
+                  required
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Create Quote Version</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Quote ID & Code</th>
+                    <th>Version</th>
+                    <th>Account & Deal FK</th>
+                    <th>Quoted Amount</th>
+                    <th>Scope Summary</th>
+                    <th>Approval Status</th>
+                    <th>Maker / Checker</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="quotesBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             4. PROJECTS & EXECUTION (#tab-projects)
+             ================================================================ -->
+        <section id="tab-projects" class="tab-panel" aria-label="Projects & Execution">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Maritime Execution (PMS, INVENTORY, DRYDOCK, KPO)</h2>
+            <button type="button" class="btn btn-export" data-export-tab="projects">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Initiate Maritime Project</h3>
+            </div>
+            <form id="newProjectForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="projectQuoteSelect">Approved / Linked Quote</label>
+                <select id="projectQuoteSelect" name="quote_id" required></select>
+              </div>
+              <div class="form-group">
+                <label for="projectNameInput">Project Name</label>
+                <input
+                  id="projectNameInput"
+                  name="project_name"
+                  type="text"
+                  placeholder="Vessel or fleet execution title"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="projectServiceLineSelect">Service Line</label>
+                <select id="projectServiceLineSelect" name="service_line" required>
+                  <option value="PMS">PMS</option>
+                  <option value="INVENTORY">INVENTORY</option>
+                  <option value="DRYDOCK">DRYDOCK</option>
+                  <option value="KPO">KPO</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="projectValueInput">Contract Value</label>
+                <input
+                  id="projectValueInput"
+                  name="contract_value"
+                  type="number"
+                  step="0.01"
+                  min="0"
+                  placeholder="0.00"
+                />
+              </div>
+              <div class="form-group">
+                <label for="projectCurrencySelect">Currency</label>
+                <select id="projectCurrencySelect" name="currency">
+                  <option value="USD">USD</option>
+                  <option value="EUR">EUR</option>
+                  <option value="INR">INR</option>
+                  <option value="AED">AED</option>
+                </select>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Create Project</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Project ID & Code</th>
+                    <th>Account / Deal / Quote FK</th>
+                    <th>Project Name</th>
+                    <th>Service Line</th>
+                    <th>Contract Value</th>
+                    <th>Start Clearance</th>
+                    <th>Delivery Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="projectsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             5. CHANGES, QA & CLOSURE (#tab-qa)
+             ================================================================ -->
+        <section id="tab-qa" class="tab-panel" aria-label="Changes, QA & Closure">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Extra Scope Change Orders & QA Release Gate</h2>
+            <button type="button" class="btn btn-export" data-export-tab="qa">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Extra Scope Change Orders</h3>
+            </div>
+            <form id="newChangeOrderForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="coProjectSelect">Target Project</label>
+                <select id="coProjectSelect" name="project_id" required></select>
+              </div>
+              <div class="form-group span-2">
+                <label for="coScopeTitleInput">Scope Change Title</label>
+                <input
+                  id="coScopeTitleInput"
+                  name="scope_title"
+                  type="text"
+                  placeholder="Additional task cards, yard work, or data scope"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="coAmountInput">Extra Amount</label>
+                <input
+                  id="coAmountInput"
+                  name="extra_amount"
+                  type="number"
+                  step="0.01"
+                  min="0"
+                  value="0"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="coCurrencySelect">Currency</label>
+                <select id="coCurrencySelect" name="currency">
+                  <option value="USD">USD</option>
+                  <option value="EUR">EUR</option>
+                  <option value="INR">INR</option>
+                  <option value="AED">AED</option>
+                </select>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit Change Order</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>CO ID & Code</th>
+                    <th>Project & Account FK</th>
+                    <th>Scope Change</th>
+                    <th>Extra Amount</th>
+                    <th>Approval Status</th>
+                    <th>Maker / Checker</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="changeOrdersBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>QA Verification & Release Sign-Off</h3>
+            </div>
+            <form id="newQaForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="qaProjectSelect">Target Project</label>
+                <select id="qaProjectSelect" name="project_id" required></select>
+              </div>
+              <div class="form-group">
+                <label for="qaChangeOrderSelect">Linked Change Order (Optional)</label>
+                <select id="qaChangeOrderSelect" name="change_order_id"></select>
+              </div>
+              <div class="form-group">
+                <label for="qaReleaseTagInput">Release Tag</label>
+                <input
+                  id="qaReleaseTagInput"
+                  name="release_tag"
+                  type="text"
+                  placeholder="e.g., REL-PMS-1.2"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="qaCriticalDefectsInput">Critical Defects</label>
+                <input
+                  id="qaCriticalDefectsInput"
+                  name="critical_defects"
+                  type="number"
+                  min="0"
+                  value="0"
+                  required
+                />
+              </div>
+              <div class="form-group span-2">
+                <label for="qaNotesInput">Verification Notes</label>
+                <input
+                  id="qaNotesInput"
+                  name="verification_notes"
+                  type="text"
+                  placeholder="Test coverage and defect summary"
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit QA Release</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>QA ID & Tag</th>
+                    <th>Project & CO FK</th>
+                    <th>Critical Defects</th>
+                    <th>Verification Notes</th>
+                    <th>Release Status</th>
+                    <th>Maker / Checker</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="qaReleasesBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             6. INVOICING & FINANCE (#tab-finance)
+             ================================================================ -->
+        <section id="tab-finance" class="tab-panel" aria-label="Invoicing & Finance">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Milestone Billing & Invoice Approvals</h2>
+            <button type="button" class="btn btn-export" data-export-tab="finance">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Create Milestone Invoice</h3>
+            </div>
+            <form id="newInvoiceForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="invoiceProjectSelect">Target Project</label>
+                <select id="invoiceProjectSelect" name="project_id" required></select>
+              </div>
+              <div class="form-group">
+                <label for="invoiceMilestoneInput">Milestone</label>
+                <input
+                  id="invoiceMilestoneInput"
+                  name="milestone_label"
+                  type="text"
+                  placeholder="e.g., Phase 1 Commissioning"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="invoiceAmountInput">Amount</label>
+                <input
+                  id="invoiceAmountInput"
+                  name="amount"
+                  type="number"
+                  step="0.01"
+                  min="0.01"
+                  placeholder="0.00"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="invoiceCurrencySelect">Currency</label>
+                <select id="invoiceCurrencySelect" name="currency">
+                  <option value="USD">USD</option>
+                  <option value="EUR">EUR</option>
+                  <option value="INR">INR</option>
+                  <option value="AED">AED</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="invoiceDueDateInput">Due Date</label>
+                <input id="invoiceDueDateInput" name="due_date" type="date" />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit Invoice</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Invoice ID & Code</th>
+                    <th>Project / Account / Quote FK</th>
+                    <th>Milestone</th>
+                    <th>Amount</th>
+                    <th>Due Date</th>
+                    <th>Billing Status</th>
+                    <th>Maker / Checker</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="invoicesBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             7. CONTROLS & GOVERNANCE (#tab-governance)
+             ================================================================ -->
+        <section id="tab-governance" class="tab-panel" aria-label="Controls & Governance">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">102-Control Baseline • Exceptions, Control Tests & WMM</h2>
+            <button type="button" class="btn btn-export" data-export-tab="governance">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Log Control Test, Waiver or WMM Action</h3>
+            </div>
+            <form id="newGovForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="govCategorySelect">Category</label>
+                <select id="govCategorySelect" name="category" required>
+                  <option value="Exception / Waiver">Exception / Waiver</option>
+                  <option value="Control Test">Control Test</option>
+                  <option value="WMM Action">WMM Action</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="govControlAreaInput">Control Area</label>
+                <input
+                  id="govControlAreaInput"
+                  name="control_area"
+                  type="text"
+                  placeholder="e.g., Access Segregation, QA Sign-Off"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="govAccountSelect">Account FK (Optional)</label>
+                <select id="govAccountSelect" name="account_id"></select>
+              </div>
+              <div class="form-group">
+                <label for="govProjectSelect">Project FK (Optional)</label>
+                <select id="govProjectSelect" name="project_id"></select>
+              </div>
+              <div class="form-group">
+                <label for="govStatusSelect">Status</label>
+                <select id="govStatusSelect" name="status">
+                  <option value="Open">Open</option>
+                  <option value="In Review">In Review</option>
+                  <option value="Approved">Approved</option>
+                  <option value="Closed">Closed</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="govTargetDateInput">Target Date</label>
+                <input id="govTargetDateInput" name="target_date" type="date" />
+              </div>
+              <div class="form-group span-2">
+                <label for="govSummaryInput">Governance Notes</label>
+                <input
+                  id="govSummaryInput"
+                  name="summary"
+                  type="text"
+                  placeholder="Control evidence, waiver rationale, or WMM action notes"
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Governance Entry</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Record ID</th>
+                    <th>Category</th>
+                    <th>Control Area</th>
+                    <th>Account / Project FK</th>
+                    <th>Baseline</th>
+                    <th>Status</th>
+                    <th>Target Date</th>
+                    <th>Owner</th>
+                  </tr>
+                </thead>
+                <tbody id="governanceBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             8. WRITE-ONLY AUDIT TRAIL (#tab-audit)
+             ================================================================ -->
+        <section id="tab-audit" class="tab-panel" aria-label="Write-Only Audit Trail">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Write-Only Data Mutation Audit Trail</h2>
+            <button type="button" class="btn btn-export" data-export-tab="audit">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Audit ID</th>
+                    <th>UTC Timestamp</th>
+                    <th>Actor</th>
+                    <th>Action</th>
+                    <th>Entity & FK ID</th>
+                    <th>Reference</th>
+                    <th>Mutation Details</th>
+                  </tr>
+                </thead>
+                <tbody id="auditTrailBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             9. SETTINGS (#tab-settings)
+             ================================================================ -->
+        <section id="tab-settings" class="tab-panel" aria-label="Settings">
+          <div class="tab-toolbar">
+            <h2 class="section-heading">Workspace Themes & Account Security</h2>
+            <button type="button" class="btn btn-export" data-export-tab="settings">
+              Export Excel
+            </button>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Balanced Executive Themes (Xiaomi Pad 9 Pro Frosted Glass)</h3>
+            </div>
+            <div id="themePickerGrid" class="theme-picker-grid"></div>
+          </div>
+
+          <div class="glass-card panel-card">
+            <div class="panel-header">
+              <h3>Change Password</h3>
+            </div>
+            <form id="changePasswordForm" class="inline-form-grid">
+              <div class="form-group">
+                <label for="currentPasswordInput">Current Password</label>
+                <div class="password-input-wrap">
+                  <input
+                    id="currentPasswordInput"
+                    name="current_password"
+                    type="password"
+                    autocomplete="current-password"
+                    placeholder="Enter current password"
+                    required
+                  />
+                  <button
+                    id="toggleCurrentPassword"
+                    type="button"
+                    class="password-toggle-btn"
+                    aria-label="Show current password"
+                    aria-pressed="false"
+                  >
+                    <svg width="18" height="18" aria-hidden="true">
+                      <use href="#icon-eye"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="newPasswordInput">New Password</label>
+                <div class="password-input-wrap">
+                  <input
+                    id="newPasswordInput"
+                    name="new_password"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Minimum 8 characters"
+                    required
+                  />
+                  <button
+                    id="toggleNewPassword"
+                    type="button"
+                    class="password-toggle-btn"
+                    aria-label="Show new password"
+                    aria-pressed="false"
+                  >
+                    <svg width="18" height="18" aria-hidden="true">
+                      <use href="#icon-eye"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="confirmPasswordInput">Confirm New Password</label>
+                <div class="password-input-wrap">
+                  <input
+                    id="confirmPasswordInput"
+                    name="confirm_password"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Re-enter new password"
+                    required
+                  />
+                  <button
+                    id="toggleConfirmPassword"
+                    type="button"
+                    class="password-toggle-btn"
+                    aria-label="Show confirm password"
+                    aria-pressed="false"
+                  >
+                    <svg width="18" height="18" aria-hidden="true">
+                      <use href="#icon-eye"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Update Password</button>
+              </div>
+            </form>
+            <div id="passwordFeedback" class="feedback-banner hidden" role="status"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
